@@ -1,0 +1,13 @@
+:root{
+  --bg:#0F1B1A; --panel:#16241F; --panel-2:#1C2B25; --line:#2A3B33;
+  --gold:#C9A24B; --gold-dim:#8a7038; --teal:#5B8A87;
+  --ink:#EDEAE0; --ink-dim:#9BAAA3; --red:#B85C4A; --green:#7FA66B; --radius:10px;
+}
+*{box-sizing:border-box;}
+body{background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,sans-serif;}
+input,select{background:var(--panel-2);border:1px solid var(--line);color:var(--ink);padding:9px 10px;border-radius:6px;font-size:13px;font-family:inherit;}
+button.btn{background:var(--gold);color:#16241F;border:none;padding:9px 16px;border-radius:6px;font-weight:600;cursor:pointer;font-size:13px;}
+button.btn:hover{background:#dcb35f;}
+button.btn.ghost{background:transparent;border:1px solid var(--line);color:var(--ink-dim);}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;}
+.amt{font-family:'Courier New',monospace;}
